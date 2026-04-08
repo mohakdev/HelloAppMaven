@@ -8,6 +8,10 @@ public class App
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello World!" );
+        String names = "World";
+        if (args.length > 0) {
+            names = String.join(", ",args);
+        }
+        System.out.println("Hello " + names + '!');
     }
 }
